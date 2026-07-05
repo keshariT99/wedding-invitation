@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Thilini & Dilanka | Wedding Invitation</title>
+<meta name="description" content="You are invited to the wedding celebration of Thilini & Nadun">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Ambient floating petals, present on every screen -->
+<div class="petal-field" id="petalField" aria-hidden="true"></div>
+
+<!-- ============ 1. SPLASH ============ -->
+<section id="splash" class="screen splash">
+  <div class="splash-frame">
+    <p class="eyebrow">Royal Invitation</p>
+    <h1 class="couple-names">Thilini <span class="amp">&amp;</span> Dilanka</h1>
+    <button class="enter-btn" id="enterBtn">
+      <span>Enter Invitation</span>
+      <svg viewBox="0 0 24 24" width="18" height="18"><path d="M8 5l8 7-8 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</section>
+
+<!-- ============ 2. ENVELOPE ============ -->
+<section id="envelope" class="screen envelope">
+  <div class="envelope-wrap" id="envelopeWrap">
+    <div class="envelope-flap"></div>
+    <div class="envelope-body">
+      <div class="wax-seal">
+        <span>T&amp;D</span>
+      </div>
+      <p class="invited-text">You are invited</p>
+    </div>
+  </div>
+  <p class="tap-hint">tap the seal to open</p>
+</section>
+
+<!-- ============ MAIN SCROLLING INVITATION ============ -->
+<main id="mainInvite" class="main-invite">
+
+  <!-- 3. HERO / ARCH -->
+  <section class="screen hero-arch" id="hero">
+    <div class="arch-frame">
+      <div class="arch-photo"></div>
+      <div class="arch-overlay">
+        <p class="eyebrow light">Save the Date</p>
+        <h2 class="hero-title">Thilini &amp; Dilanka</h2>
+        <div class="hero-divider"></div>
+        <p class="hero-date">28 . 08 . 2026</p>
+        <p class="hero-venue">The Golden Pearl &middot; Tangalle</p>
+      </div>
+    </div>
+    <div class="scroll-cue"><span></span></div>
+  </section>
+
+  <!-- 4. CELEBRATION OF LOVE -->
+  <section class="screen quote-section" id="quoteSection">
+    <div class="quote-heart">&#10084;</div>
+    <p class="eyebrow">The Celebration of Love</p>
+    <h2 class="quote-heading">Thilini<br><span class="amp small">&amp;</span><br>Dilanka</h2>
+    <p class="quote-text">"Together with our families, we joyfully invite you to join us as we begin our forever."</p>
+  </section>
+
+  <!-- 5. COUNTDOWN -->
+  <section class="screen countdown-section" id="countdownSection">
+    <p class="eyebrow light">The Final Countdown</p>
+    <h2 class="countdown-heading">Until We Say <span class="quoted">"I Do"</span></h2>
+    <p class="countdown-sub">Time is standing still as we eagerly await the moment our forever begins.</p>
+    <div class="countdown-grid">
+      <div class="count-box"><span id="cd-days">00</span><small>Days</small></div>
+      <div class="count-box"><span id="cd-hours">00</span><small>Hours</small></div>
+      <div class="count-box"><span id="cd-mins">00</span><small>Minutes</small></div>
+      <div class="count-box"><span id="cd-secs">00</span><small>Seconds</small></div>
+    </div>
+  </section>
+
+  <!-- 6. THE COUPLE -->
+  <section class="screen couple-section" id="coupleSection">
+    <p class="eyebrow">The Proposal</p>
+    <h2 class="section-title">Thilini &amp; Dilanka</h2>
+    <div class="couple-photo-frame">
+      <div class="couple-photo"></div>
+    </div>
+
+    <div class="couple-cards">
+      <div class="couple-card">
+        <p class="card-label">The Bride</p>
+        <h3 class="card-name">Thilini</h3>
+        <p class="card-sub">Daughter of Mr. B.Sirinimala &amp; Mrs. Geethani Renuka Sudusinghe</p>
+      </div>
+      <div class="couple-card">
+        <p class="card-label">The Groom</p>
+        <h3 class="card-name">Dilanka</h3>
+        <p class="card-sub">Son of Mr. Alfred Bandara &amp; Mrs. Nayana Deepika Munasinghe</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CEREMONY DETAILS -->
+  <section class="screen details-section" id="detailsSection">
+    <p class="eyebrow light">A Sacred Union</p>
+    <h2 class="section-title light">A Celebration of<br><span class="script">Tradition &amp; Love</span></h2>
+    <p class="details-copy">We are honored to invite you to witness our union as we exchange vows in a traditional Poruwa ceremony, surrounded by the beauty of nature and the warmth of our loved ones.</p>
+
+    <div class="timeline">
+      <div class="timeline-row">
+        <div class="timeline-icon">&#128197;</div>
+        <div>
+          <p class="timeline-main">Friday, August 28, 2026</p>
+          <!--p class="timeline-sub">The year two thousand twenty six</p>-->
+        </div>
+      </div>
+      <div class="timeline-row">
+        <div class="timeline-icon">&#128336;</div>
+        <div>
+          <p class="timeline-main">9:51 AM &ndash; 10:30 AM</p>
+          <p class="timeline-sub">Poruwa Ceremony</p>
+        </div>
+      </div>
+      <div class="timeline-row">
+        <div class="timeline-icon">&#128205;</div>
+        <div>
+          <p class="timeline-main">Waters Edge</p>
+          <p class="timeline-sub">Battaramulla, Sri Lanka</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. GALLERY -->
+  <section class="screen gallery-section" id="gallerySection">
+    <p class="eyebrow">A Lifetime of</p>
+    <h2 class="section-title">Our Gallery</h2>
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gallery-item ph1"></div>
+      <div class="gallery-item ph2"></div>
+      <div class="gallery-item ph3"></div>
+      <div class="gallery-item ph4"></div>
+      <div class="gallery-item ph5"></div>
+      <div class="gallery-item ph6"></div>
+    </div>
+    <p class="gallery-hint">Replace the photo placeholders in <code>style.css</code> / <code>assets</code> with your own pictures.</p>
+  </section>
+
+  <!-- 9. RESERVATION / RSVP -->
+  <section class="screen rsvp-section" id="rsvpSection">
+
+    <div class="rsvp-date-card">
+      <p class="rsvp-eyebrow">Monday</p>
+      <h2 class="rsvp-date-num">04</h2>
+      <p class="rsvp-month">January</p>
+      <p class="rsvp-year">Twenty Twenty Seven</p>
+    </div>
+
+    <div class="rsvp-form-card">
+      <p class="eyebrow">Kindly</p>
+      <h2 class="section-title">RSVP</h2>
+      <p class="rsvp-deadline">Please let us know by <strong>25.12.2026</strong></p>
+
+      <form id="rsvpForm" class="rsvp-form" autocomplete="off">
+        <div class="toggle-row" data-group="attendance">
+          <button type="button" class="toggle-btn active" data-value="Attending">Attending</button>
+          <button type="button" class="toggle-btn" data-value="Not Attending">Not Attending</button>
+        </div>
+
+        <div class="toggle-row" data-group="partySize">
+          <button type="button" class="toggle-btn active" data-value="Individual">Individual</button>
+          <button type="button" class="toggle-btn" data-value="Family">Family</button>
+        </div>
+
+        <label class="field-label" for="guestName">Your Name</label>
+        <input type="text" id="guestName" name="guestName" placeholder="Your full name" required>
+
+        <label class="field-label" for="guestCount">Number of Guests</label>
+        <input type="number" id="guestCount" name="guestCount" min="1" value="1">
+
+        <label class="field-label" for="foodPref">Meal Preference</label>
+        <select id="foodPref" name="foodPref">
+          <option value="Non-Veg">Non-Veg</option>
+          <option value="Veg">Veg</option>
+        </select>
+
+        <button type="submit" class="submit-btn" id="submitRsvpBtn">Submit RSVP</button>
+        <p class="rsvp-status" id="rsvpStatus"></p>
+      </form>
+    </div>
+
+    <div class="venue-card">
+      <div class="venue-photo"></div>
+      <div class="venue-info">
+        <p class="venue-eyebrow">&#128205;</p>
+        <h3 class="venue-name">Waters Edge Hotel</h3>
+        <p class="venue-address">Battaramulla, Sri Lanka</p>
+        <a class="view-map-btn" href="https://maps.google.com/?q=Waters+Edge+Battaramulla" target="_blank" rel="noopener">View Map</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. CONTACT -->
+  <section class="screen contact-section" id="contactSection">
+    <div class="badge-ring">
+      <svg viewBox="0 0 200 200" class="ring-text">
+        <defs>
+          <path id="circlePath" d="M 100,100 m -78,0 a 78,78 0 1,1 156,0 a 78,78 0 1,1 -156,0" />
+        </defs>
+        <text font-size="12" letter-spacing="3">
+          <textPath href="#circlePath" startOffset="0%">FOREVER AND ALWAYS &middot; THILINI &amp; NADUN &middot;</textPath>
+        </text>
+      </svg>
+      <div class="badge-center"><span class="heart-tiny">&#10084;</span><span>T&amp;N</span></div>
+    </div>
+
+    <h2 class="contact-title">Thilini &amp; Nadun</h2>
+    <p class="contact-quote">"A journey of a thousand miles begins with a single step, and we're so incredibly happy to take it together."</p>
+
+    <p class="contact-label">Contact More Details</p>
+    <div class="contact-icons">
+      <a href="tel:+94771234567" aria-label="Call">&#128222;</a>
+      <a href="https://wa.me/94771234567" target="_blank" rel="noopener" aria-label="WhatsApp">&#128172;</a>
+      <a href="mailto:hello@thilininadun.wedding" aria-label="Email">&#9993;</a>
+    </div>
+    <p class="contact-phone">+94 77 123 4567</p>
+
+    <p class="footer-note">Made with love for Thilini &amp; Nadun's wedding</p>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
