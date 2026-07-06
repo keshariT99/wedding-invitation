@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-<title>Thilini & Dilanka | Wedding Invitation</title>
+<title>Thilini & Nadun | Wedding Invitation</title>
 <meta name="description" content="You are invited to the wedding celebration of Thilini & Nadun">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,7 +21,7 @@
 <section id="splash" class="screen splash">
   <div class="splash-frame">
     <p class="eyebrow">Royal Invitation</p>
-    <h1 class="couple-names">Thilini <span class="amp">&amp;</span> Dilanka</h1>
+    <h1 class="couple-names">Thilini <span class="amp">&amp;</span> Nadun</h1>
     <button class="enter-btn" id="enterBtn">
       <span>Enter Invitation</span>
       <svg viewBox="0 0 24 24" width="18" height="18"><path d="M8 5l8 7-8 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -29,16 +29,70 @@
   </div>
 </section>
 
-<!-- ============ 2. ENVELOPE ============ -->
+<!-- ============ 2. ENVELOPE (full screen) ============ -->
 <section id="envelope" class="screen envelope">
   <div class="envelope-wrap" id="envelopeWrap">
-    <div class="envelope-flap"></div>
-    <div class="envelope-body">
-      <div class="wax-seal">
-        <span>T&amp;D</span>
-      </div>
-      <p class="invited-text">You are invited</p>
-    </div>
+
+    <!-- textured teal surface, fills entire screen -->
+    <div class="envelope-texture"></div>
+
+    <!-- static lower V fold, always visible -->
+    <div class="envelope-fold-lines" aria-hidden="true"></div>
+
+    <!-- top flap, rotates open on tap -->
+    <div class="envelope-flap" id="envelopeFlap"></div>
+
+    <!-- gold laurel wax seal -->
+    <button type="button" class="wax-seal" id="waxSealBtn" aria-label="Tap to open your invitation">
+      <svg viewBox="0 0 200 200" class="seal-svg">
+        <defs>
+          <radialGradient id="sealGold" cx="35%" cy="30%" r="75%">
+            <stop offset="0%" stop-color="#f6e3ad"/>
+            <stop offset="45%" stop-color="#d9ad55"/>
+            <stop offset="80%" stop-color="#b3852f"/>
+            <stop offset="100%" stop-color="#8a651f"/>
+          </radialGradient>
+          <radialGradient id="sealInner" cx="35%" cy="30%" r="75%">
+            <stop offset="0%" stop-color="#eccf82"/>
+            <stop offset="60%" stop-color="#c99c44"/>
+            <stop offset="100%" stop-color="#9c7524"/>
+          </radialGradient>
+        </defs>
+
+        <circle cx="100" cy="100" r="94" fill="url(#sealGold)"/>
+        <circle cx="100" cy="100" r="94" fill="none" stroke="#7a5a1a" stroke-width="1.5" opacity="0.5"/>
+        <circle cx="100" cy="100" r="80" fill="url(#sealInner)" stroke="#8a651f" stroke-width="1"/>
+        <circle cx="100" cy="100" r="80" fill="none" stroke="#f6e3ad" stroke-width="1.5" opacity="0.6"/>
+
+        <!-- laurel branch, left -->
+        <g fill="#7a5a1a" opacity="0.85">
+          <path d="M62 138 C50 128,45 112,50 96 C52 104,58 110,66 113 C58 108,54 100,55 90 C59 98,66 103,74 105 C67 99,64 90,66 80"
+                fill="none" stroke="#7a5a1a" stroke-width="2.4" stroke-linecap="round"/>
+          <ellipse cx="52" cy="99" rx="6" ry="3.2" transform="rotate(-35 52 99)"/>
+          <ellipse cx="58" cy="112" rx="6" ry="3.2" transform="rotate(-20 58 112)"/>
+          <ellipse cx="66" cy="123" rx="6" ry="3.2" transform="rotate(-8 66 123)"/>
+          <ellipse cx="65" cy="90" rx="5.5" ry="3" transform="rotate(-45 65 90)"/>
+          <ellipse cx="73" cy="102" rx="5.5" ry="3" transform="rotate(-30 73 102)"/>
+        </g>
+
+        <!-- laurel branch, right (mirrored) -->
+        <g fill="#7a5a1a" opacity="0.85">
+          <path d="M138 138 C150 128,155 112,150 96 C148 104,142 110,134 113 C142 108,146 100,145 90 C141 98,134 103,126 105 C133 99,136 90,134 80"
+                fill="none" stroke="#7a5a1a" stroke-width="2.4" stroke-linecap="round"/>
+          <ellipse cx="148" cy="99" rx="6" ry="3.2" transform="rotate(35 148 99)"/>
+          <ellipse cx="142" cy="112" rx="6" ry="3.2" transform="rotate(20 142 112)"/>
+          <ellipse cx="134" cy="123" rx="6" ry="3.2" transform="rotate(8 134 123)"/>
+          <ellipse cx="135" cy="90" rx="5.5" ry="3" transform="rotate(45 135 90)"/>
+          <ellipse cx="127" cy="102" rx="5.5" ry="3" transform="rotate(30 127 102)"/>
+        </g>
+
+        <line x1="100" y1="66" x2="100" y2="134" stroke="#7a5a1a" stroke-width="1.4" opacity="0.55"/>
+        <text x="78" y="115" font-family="Playfair Display, serif" font-size="52" font-weight="700" fill="#5a3f10" text-anchor="middle">T</text>
+        <text x="122" y="115" font-family="Playfair Display, serif" font-size="52" font-weight="700" fill="#5a3f10" text-anchor="middle">N</text>
+      </svg>
+    </button>
+
+    <p class="invited-text">You are invited</p>
   </div>
   <p class="tap-hint">tap the seal to open</p>
 </section>
@@ -52,10 +106,10 @@
       <div class="arch-photo"></div>
       <div class="arch-overlay">
         <p class="eyebrow light">Save the Date</p>
-        <h2 class="hero-title">Thilini &amp; Dilanka</h2>
+        <h2 class="hero-title">Thilini &amp; Nadun</h2>
         <div class="hero-divider"></div>
-        <p class="hero-date">28 . 08 . 2026</p>
-        <p class="hero-venue">The Golden Pearl &middot; Tangalle</p>
+        <p class="hero-date">20 . 08 . 2026</p>
+        <p class="hero-venue">Waters Edge &middot; Battaramulla</p>
       </div>
     </div>
     <div class="scroll-cue"><span></span></div>
@@ -65,7 +119,7 @@
   <section class="screen quote-section" id="quoteSection">
     <div class="quote-heart">&#10084;</div>
     <p class="eyebrow">The Celebration of Love</p>
-    <h2 class="quote-heading">Thilini<br><span class="amp small">&amp;</span><br>Dilanka</h2>
+    <h2 class="quote-heading">Thilini<br><span class="amp small">&amp;</span><br>Nadun</h2>
     <p class="quote-text">"Together with our families, we joyfully invite you to join us as we begin our forever."</p>
   </section>
 
@@ -85,7 +139,7 @@
   <!-- 6. THE COUPLE -->
   <section class="screen couple-section" id="coupleSection">
     <p class="eyebrow">The Proposal</p>
-    <h2 class="section-title">Thilini &amp; Dilanka</h2>
+    <h2 class="section-title">Thilini &amp; Nadun</h2>
     <div class="couple-photo-frame">
       <div class="couple-photo"></div>
     </div>
@@ -94,12 +148,12 @@
       <div class="couple-card">
         <p class="card-label">The Bride</p>
         <h3 class="card-name">Thilini</h3>
-        <p class="card-sub">Daughter of Mr. B.Sirinimala &amp; Mrs. Geethani Renuka Sudusinghe</p>
+        <p class="card-sub">Daughter of Mr. &amp; Mrs. Silva</p>
       </div>
       <div class="couple-card">
         <p class="card-label">The Groom</p>
-        <h3 class="card-name">Dilanka</h3>
-        <p class="card-sub">Son of Mr. Alfred Bandara &amp; Mrs. Nayana Deepika Munasinghe</p>
+        <h3 class="card-name">Nadun</h3>
+        <p class="card-sub">Son of Mr. &amp; Mrs. Perera</p>
       </div>
     </div>
   </section>
@@ -114,22 +168,22 @@
       <div class="timeline-row">
         <div class="timeline-icon">&#128197;</div>
         <div>
-          <p class="timeline-main">Friday, August 28</p>
+          <p class="timeline-main">Thursday, August 20</p>
           <p class="timeline-sub">The year two thousand twenty six</p>
         </div>
       </div>
       <div class="timeline-row">
         <div class="timeline-icon">&#128336;</div>
         <div>
-          <p class="timeline-main">10:01 AM &ndash; 10:25 AM</p>
+          <p class="timeline-main">9:51 AM &ndash; 10:30 AM</p>
           <p class="timeline-sub">Poruwa Ceremony</p>
         </div>
       </div>
       <div class="timeline-row">
         <div class="timeline-icon">&#128205;</div>
         <div>
-          <p class="timeline-main">The Golden Pearl Hotel</p>
-          <p class="timeline-sub">Tangalle, Sri Lanka</p>
+          <p class="timeline-main">Waters Edge</p>
+          <p class="timeline-sub">Battaramulla, Sri Lanka</p>
         </div>
       </div>
     </div>
@@ -182,7 +236,12 @@
         <label class="field-label" for="guestCount">Number of Guests</label>
         <input type="number" id="guestCount" name="guestCount" min="1" value="1">
 
-        
+        <label class="field-label" for="foodPref">Meal Preference</label>
+        <select id="foodPref" name="foodPref">
+          <option value="Non-Veg">Non-Veg</option>
+          <option value="Veg">Veg</option>
+        </select>
+
         <button type="submit" class="submit-btn" id="submitRsvpBtn">Submit RSVP</button>
         <p class="rsvp-status" id="rsvpStatus"></p>
       </form>
@@ -192,9 +251,9 @@
       <div class="venue-photo"></div>
       <div class="venue-info">
         <p class="venue-eyebrow">&#128205;</p>
-        <h3 class="venue-name">The Golden Pearl Hotel</h3>
-        <p class="venue-address">Tangalle, Sri Lanka</p>
-        <a class="view-map-btn" href="https://maps.app.goo.gl/ReMGz8Bdxod11TnP6?g_st=iw" target="_blank" rel="noopener">View Map</a>
+        <h3 class="venue-name">Waters Edge Hotel</h3>
+        <p class="venue-address">Battaramulla, Sri Lanka</p>
+        <a class="view-map-btn" href="https://maps.google.com/?q=Waters+Edge+Battaramulla" target="_blank" rel="noopener">View Map</a>
       </div>
     </div>
   </section>
@@ -207,24 +266,24 @@
           <path id="circlePath" d="M 100,100 m -78,0 a 78,78 0 1,1 156,0 a 78,78 0 1,1 -156,0" />
         </defs>
         <text font-size="12" letter-spacing="3">
-          <textPath href="#circlePath" startOffset="0%">FOREVER AND ALWAYS &middot; THILINI &amp; Dilanka &middot;</textPath>
+          <textPath href="#circlePath" startOffset="0%">FOREVER AND ALWAYS &middot; THILINI &amp; NADUN &middot;</textPath>
         </text>
       </svg>
-      <div class="badge-center"><span class="heart-tiny">&#10084;</span><span>T&amp;D</span></div>
+      <div class="badge-center"><span class="heart-tiny">&#10084;</span><span>T&amp;N</span></div>
     </div>
 
-    <h2 class="contact-title">Thilini &amp; Dilanka</h2>
+    <h2 class="contact-title">Thilini &amp; Nadun</h2>
     <p class="contact-quote">"A journey of a thousand miles begins with a single step, and we're so incredibly happy to take it together."</p>
 
     <p class="contact-label">Contact More Details</p>
     <div class="contact-icons">
-      <a href="tel:+94778253786" aria-label="Call">&#128222;</a>
-      <a href="https://wa.me/94778253786" target="_blank" rel="noopener" aria-label="WhatsApp">&#128172;</a>
-      <a href="mailto:dkavinda2011@GMAIL.COM.wedding" aria-label="Email">&#9993;</a>
+      <a href="tel:+94771234567" aria-label="Call">&#128222;</a>
+      <a href="https://wa.me/94771234567" target="_blank" rel="noopener" aria-label="WhatsApp">&#128172;</a>
+      <a href="mailto:hello@thilininadun.wedding" aria-label="Email">&#9993;</a>
     </div>
-    <p class="contact-phone">+94 77 825 3786</p>
+    <p class="contact-phone">+94 77 123 4567</p>
 
-    <p class="footer-note">Made with love for Thilini &amp; Dilanka's wedding</p>
+    <p class="footer-note">Made with love for Thilini &amp; Nadun's wedding</p>
   </section>
 
 </main>
